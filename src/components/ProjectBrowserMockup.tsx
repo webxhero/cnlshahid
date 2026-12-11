@@ -18,6 +18,10 @@ export const ProjectBrowserMockup: React.FC<ProjectBrowserMockupProps> = ({
   title,
   displayUrl = '',
   liveUrl,
+<<<<<<< HEAD
+=======
+  imageUrl,
+>>>>>>> cde447b (Update portfolio project)
   category,
   tag,
   onClick,
@@ -44,14 +48,44 @@ export const ProjectBrowserMockup: React.FC<ProjectBrowserMockupProps> = ({
   return (
     <div
       onClick={onClick}
+<<<<<<< HEAD
       className="group/card-header relative w-full h-44 sm:h-48 rounded-[14px] overflow-hidden p-5 flex flex-col justify-between cursor-pointer transition-all duration-400 ease-out select-none border border-white/10 hover:border-[#a2ba92]/40"
+=======
+      className="group/card-header relative isolate w-full aspect-video min-h-[180px] max-h-[340px] rounded-[14px] overflow-hidden p-5 sm:p-6 flex flex-col justify-between cursor-pointer transition-all duration-400 ease-out select-none border border-white/10 hover:border-[#a2ba92]/40"
+>>>>>>> cde447b (Update portfolio project)
       style={{
         background: 'linear-gradient(135deg, #18181b 0%, #09090b 100%)',
       }}
     >
+<<<<<<< HEAD
       {/* 1. CSS Radial Grid Texture Overlay */}
       <div
         className="absolute inset-0 pointer-events-none opacity-25"
+=======
+      {/* Optional 16:9 project screenshot. Use a 1920x1080 source for best results. */}
+      {imageUrl ? (
+        <img
+          src={imageUrl}
+          alt={`${title} website preview`}
+          loading="lazy"
+          decoding="async"
+          className="absolute inset-0 z-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover/card-header:scale-[1.03]"
+        />
+      ) : null}
+
+      {/* Contrast layer keeps the project labels readable over bright screenshots. */}
+      <div
+        className={`absolute inset-0 z-[1] pointer-events-none ${
+          imageUrl
+            ? 'bg-gradient-to-b from-black/55 via-black/10 to-black/75'
+            : 'bg-transparent'
+        }`}
+      />
+
+      {/* 1. CSS Radial Grid Texture Overlay */}
+      <div
+        className={`absolute inset-0 z-[2] pointer-events-none ${imageUrl ? 'opacity-[0.08]' : 'opacity-25'}`}
+>>>>>>> cde447b (Update portfolio project)
         style={{
           backgroundImage: 'radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px)',
           backgroundSize: '16px 16px',
@@ -60,7 +94,11 @@ export const ProjectBrowserMockup: React.FC<ProjectBrowserMockupProps> = ({
 
       {/* 2. Ambient Top-Left Accent Radial Glow */}
       <div
+<<<<<<< HEAD
         className="absolute -top-12 -left-12 w-48 h-48 rounded-full pointer-events-none transition-opacity duration-400 opacity-70 group-hover/card-header:opacity-100"
+=======
+        className="absolute z-[3] -top-12 -left-12 w-48 h-48 rounded-full pointer-events-none transition-opacity duration-400 opacity-70 group-hover/card-header:opacity-100"
+>>>>>>> cde447b (Update portfolio project)
         style={{
           background: 'radial-gradient(circle, rgba(162, 186, 146, 0.16) 0%, transparent 70%)',
         }}

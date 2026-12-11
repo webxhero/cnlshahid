@@ -91,6 +91,10 @@ export const PROJECTS: Project[] = [
     category: 'Agency',
     url: 'https://webxhero.com',
     displayUrl: 'webxhero.com',
+<<<<<<< HEAD
+=======
+    imageUrl: 'https://webxhero.com/wp-content/uploads/2026/06/Webxhero-Web-Development-Agency.webp', // Add a 1920x1080 image URL here
+>>>>>>> cde447b (Update portfolio project)
     shortDescription: 'Digital agency web platform focusing on no-code solutions and modern web design.',
     fullDescription: 'Designed and developed a sleek, modern digital agency website for WebXHero. The platform serves as a showcase for high-converting no-code solutions, custom Elementor widgets, interactive portfolio cases, and client lead funnels.',
     client: 'WebXHero Agency',
@@ -118,6 +122,10 @@ export const PROJECTS: Project[] = [
     category: 'LMS',
     url: 'https://camsprep.com',
     displayUrl: 'camsprep.com',
+<<<<<<< HEAD
+=======
+    imageUrl: 'https://webxhero.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-210552.png', // Add a 1920x1080 image URL here
+>>>>>>> cde447b (Update portfolio project)
     shortDescription: 'Comprehensive mock test, certification, and compliance learning platform.',
     fullDescription: 'A robust EdTech compliance platform built for financial certification candidates. Features timed practice exams, detailed question rationale breakdowns, student progress tracking, automated scoring, and subscription access.',
     client: 'Camsprep LLC',
@@ -145,6 +153,10 @@ export const PROJECTS: Project[] = [
     category: 'E-commerce',
     url: 'https://handymanservicesg.net',
     displayUrl: 'handymanservicesg.net',
+<<<<<<< HEAD
+=======
+    imageUrl: 'https://webxhero.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-210650.png', // Add a 1920x1080 image URL here
+>>>>>>> cde447b (Update portfolio project)
     shortDescription: 'High-conversion business website with optimized service structure for Singapore market.',
     fullDescription: 'Developed a high-converting local service portal tailored for Singapore. Built with clear service callouts, instant WhatsApp lead triggers, service quote estimators, and mobile-first responsive architecture.',
     client: 'Handyman Services Singapore',
@@ -163,6 +175,7 @@ export const PROJECTS: Project[] = [
   },
   {
     id: 'litonmiah-portfolio',
+<<<<<<< HEAD
     title: 'Liton Miah Portfolio',
     category: 'Portfolio',
     url: 'https://mdlitonmiah.com',
@@ -170,6 +183,16 @@ export const PROJECTS: Project[] = [
     shortDescription: 'Modern, fast-loading personal showcase portfolio.',
     fullDescription: 'A custom personal brand website designed to highlight creative projects, client testimonials, and professional achievements with dark mode minimalist visual design.',
     client: 'MD Liton Miah',
+=======
+    title: 'Rahe Nezat Institute',
+    category: 'LMS',
+    url: 'https://rahenazatinstitute.com',
+    displayUrl: 'rahenazatinstitute.com',
+    imageUrl: 'https://webxhero.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-205828.png', // Add a 1920x1080 image URL here
+    shortDescription: 'Modern, fast-loading learning management website.',
+    fullDescription: 'A custom learning management website designed to highlight stundent, client testimonials, and professional achievements with dark mode minimalist visual design.',
+    client: 'Rahe Nezat',
+>>>>>>> cde447b (Update portfolio project)
     location: 'Bangladesh',
     year: '2024',
     role: 'UI/UX & WordPress Developer',

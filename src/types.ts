@@ -14,6 +14,11 @@ export interface Project {
   techStack: string[];
   keyDeliverables: string[];
   figmaUrl?: string;
+<<<<<<< HEAD
+=======
+  /** Optional 16:9 project preview image (recommended source: 1920x1080). */
+  imageUrl?: string;
+>>>>>>> cde447b (Update portfolio project)
   testimonial?: {
     quote: string;
     author: string;

@@ -17,6 +17,10 @@ import {
   ShieldCheck
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+<<<<<<< HEAD
+=======
+import { PROJECTS } from '../data/portfolioData';
+>>>>>>> cde447b (Update portfolio project)
 import { Contact } from './Contact';
 import { ProjectBrowserMockup } from './ProjectBrowserMockup';
 
@@ -28,6 +32,10 @@ interface DetailedProject {
   isFigmaToWp?: boolean;
   liveUrl?: string;
   displayUrl?: string;
+<<<<<<< HEAD
+=======
+  imageUrl?: string;
+>>>>>>> cde447b (Update portfolio project)
   description: string;
   metricsBadge: string;
   techStack: string[];
@@ -149,6 +157,10 @@ export const ProjectsPage: React.FC = () => {
     },
     {
       id: 'foundation-saudi',
+<<<<<<< HEAD
+=======
+      imageUrl: '', // Optional 1920x1080 preview image URL
+>>>>>>> cde447b (Update portfolio project)
       title: 'Foundation Other Chance Commission — Non-Profit Business Portal',
       categoryKeys: ['business'],
       categoryDisplay: 'Business & Agency',
@@ -167,6 +179,10 @@ export const ProjectsPage: React.FC = () => {
     },
     {
       id: 'woocommerce-custom',
+<<<<<<< HEAD
+=======
+      imageUrl: '', // Optional 1920x1080 preview image URL
+>>>>>>> cde447b (Update portfolio project)
       title: 'Custom WooCommerce E-Commerce Store Build',
       categoryKeys: ['ecommerce'],
       categoryDisplay: 'E-Commerce & WooCommerce',
@@ -268,6 +284,13 @@ export const ProjectsPage: React.FC = () => {
                       title={project.title}
                       displayUrl={project.displayUrl}
                       liveUrl={project.liveUrl}
+<<<<<<< HEAD
+=======
+                      imageUrl={
+                        project.imageUrl ||
+                        PROJECTS.find((portfolioProject) => portfolioProject.url === project.liveUrl)?.imageUrl
+                      }
+>>>>>>> cde447b (Update portfolio project)
                       metricsBadge={project.metricsBadge}
                       category={project.categoryDisplay}
                       onClick={() => {

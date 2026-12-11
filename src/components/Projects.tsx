@@ -114,6 +114,10 @@ export const Projects: React.FC<ProjectsProps> = ({ onNavigate }) => {
                     title={project.title}
                     displayUrl={project.displayUrl}
                     liveUrl={project.url}
+<<<<<<< HEAD
+=======
+                    imageUrl={project.imageUrl}
+>>>>>>> cde447b (Update portfolio project)
                     pageSpeed={project.pageSpeedScore}
                     category={project.category}
                     onClick={() => setActiveProject(project)}
